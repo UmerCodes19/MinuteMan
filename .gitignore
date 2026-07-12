@@ -1,0 +1,4 @@
+node_modules/
+minuteman_store.json
+*.pyc
+__pycache__/

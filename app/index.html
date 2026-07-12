@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MinuteMan — Private Meeting Note-Taker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Persistent Recording Banner (visible on all screens during capture) -->
+  <div id="recBanner" class="rec-banner">
+    <div class="rec-indicator-group">
+      <div class="rec-pulse-dot"></div>
+      <span class="rec-label">Recording — System Audio</span>
+      <span id="recDuration" class="rec-timer">00:00:00</span>
+    </div>
+    <button id="bannerStopBtn" class="btn btn-stop">Stop Recording</button>
+  </div>
+
+  <div class="app-container">
+    
+    <!-- Sidebar / Left Rail Nav -->
+    <div id="sidebar" class="sidebar">
+      <div>
+        <div class="brand-section">
+          <div id="brandDot" class="brand-dot"></div>
+          <span class="brand-title">MinuteMan</span>
+        </div>
+        <ul class="nav-links">
+          <li>
+            <div id="navHome" class="nav-item active">
+              <span>Home</span>
+            </div>
+          </li>
+          <li>
+            <div id="navSettings" class="nav-item">
+              <span>Settings</span>
+            </div>
+          </li>
+          <li>
+            <div id="navPrivacy" class="nav-item">
+              <span>Privacy & Storage</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="sidebar-footer">
+        v1.0.0 (Local)
+      </div>
+    </div>
+
+    <!-- Main Dynamic Screen Content Area -->
+    <div class="main-content">
+      <div class="scroll-view">
+        <div id="screenContainer" class="reading-container">
+          
+          <!-- Screens will be dynamically loaded/swapped by app.js here -->
+          
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

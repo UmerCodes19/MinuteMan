@@ -1,0 +1,20 @@
+{
+  "name": "minuteman",
+  "version": "1.0.0",
+  "description": "Private local meeting note-taker",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "privacy",
+    "meeting-notes",
+    "whisper",
+    "ollama"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}
